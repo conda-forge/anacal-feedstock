@@ -1,6 +1,6 @@
 {% set name = "AnaCal" %}
-{% set version = "0.8.5" %}
-{% set sha256 = "4f65f7280b7d393f88f585766788d4d85f9faebbdf74e774b31069b815bbca2d" %}
+{% set version = "0.8.6" %}
+{% set sha256 = "fb6139eb1f5803c30790f88dc74990e4f219236e0db39f202528608740429ee0" %}
 
 package:
   name: {{ name|lower }}
